@@ -116,14 +116,14 @@ const ReportActions = () => {
         <span>{t("report.actions.home")}</span>
       </button>
 
-      <button
+      {/* <button
         type="button"
         className="action-btn whatsapp-btn"
         onClick={handleWhatsappShare}
       >
         <FontAwesomeIcon icon={faWhatsapp} />
         <span>{t("report.actions.whatsapp")}</span>
-      </button>
+      </button> */}
 
       <button
         type="button"
@@ -134,14 +134,14 @@ const ReportActions = () => {
         <span>{t("report.actions.share")}</span>
       </button>
 
-      <button
+      {/* <button
         type="button"
         className="action-btn copy-btn"
         onClick={copyLink}
       >
         <FontAwesomeIcon icon={faCopy} />
         <span>{t("report.actions.copyLink")}</span>
-      </button>
+      </button> */}
 
       {/* Theme Toggle */}
       <button

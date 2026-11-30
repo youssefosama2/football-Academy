@@ -72,7 +72,7 @@ export default function Players() {
               </span>
 
               <h2 className="players-title">
-                {t("players.title")}
+                {t("players.titles")}
               </h2>
 
               <p className="players-subtitle">
