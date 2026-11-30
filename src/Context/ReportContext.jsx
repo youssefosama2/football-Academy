@@ -26,20 +26,30 @@ export const ReportProvider = ({
   const [currentEvaluation, setCurrentEvaluation] = useState(null);
   const [allEvaluations, setAllEvaluations] = useState([]);
   const [academyStats, setAcademyStats] = useState(null);
+  const [playerSubscription, setPlayerSubscription] = useState(null);
   const [loading, setLoading] = useState(true);
 
   const loadReportData = useCallback(async () => {
+    // التحقق من وجود كود اللاعب
     if (!playerCode) {
       setPlayerData(null);
       setCurrentEvaluation(null);
       setAllEvaluations([]);
       setAcademyStats(null);
+      setPlayerSubscription(null);
       setLoading(false);
       return;
     }
 
     try {
       setLoading(true);
+
+      // منع عرض بيانات اللاعب السابق أثناء تحميل التقرير الجديد
+      setPlayerData(null);
+      setCurrentEvaluation(null);
+      setAllEvaluations([]);
+      setAcademyStats(null);
+      setPlayerSubscription(null);
 
       let reportData = null;
 
@@ -74,18 +84,26 @@ export const ReportProvider = ({
         setCurrentEvaluation(null);
         setAllEvaluations([]);
         setAcademyStats(null);
+        setPlayerSubscription(null);
         return;
       }
 
       const player = reportData.player;
 
+      // قراءة ملخص الاشتراك من نفس RPC الخاص بالتقرير العام
+      // لا يوجد استعلام منفصل على جدول subscriptions
+      const subscriptionSummary = reportData.subscription ?? null;
+
+      // تجهيز التقييمات
       const playerEvaluations = Array.isArray(reportData.evaluations)
         ? reportData.evaluations
         : [];
 
+      // حفظ بيانات اللاعب والتقرير
       setPlayerData(player);
       setAllEvaluations(playerEvaluations);
       setAcademyStats(reportData.academyStats || null);
+      setPlayerSubscription(subscriptionSummary);
 
       // اختيار التقييم الحالي
       if (playerEvaluations.length > 0) {
@@ -100,7 +118,6 @@ export const ReportProvider = ({
       } else {
         setCurrentEvaluation(null);
       }
-
     } catch (error) {
       console.error("ReportContext Error:", error);
 
@@ -108,7 +125,7 @@ export const ReportProvider = ({
       setCurrentEvaluation(null);
       setAllEvaluations([]);
       setAcademyStats(null);
-
+      setPlayerSubscription(null);
     } finally {
       setLoading(false);
     }
@@ -125,6 +142,7 @@ export const ReportProvider = ({
         currentEvaluation,
         allEvaluations,
         academyStats,
+        playerSubscription,
         loading,
       }}
     >

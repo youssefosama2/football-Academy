@@ -119,3 +119,70 @@
 [data-theme="dark"] .lang-action-btn:hover {
   background: #475569;
 }
+/* =========================
+   MOBILE
+========================= */
+
+/* @media (max-width: 768px) {
+  .report-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 20px;
+  }
+
+  .action-btn {
+    width: 100%;
+    min-width: 0;
+    height: 50px;
+    padding: 0 8px;
+    gap: 9px;
+    border-radius: 13px;
+    font-size: 13px;
+  }
+
+  .action-btn svg {
+    font-size: 16px;
+  }
+
+  .theme-action-btn {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 55%;
+    max-width: 190px;
+    background: #f1f5f9;
+    color: #475569;
+  }
+} */
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 380px) {
+  .report-actions {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .action-btn {
+    height: 46px;
+    font-size: 12px;
+    gap: 7px;
+    padding: 0 5px;
+  }
+
+  .action-btn svg {
+    font-size: 14px;
+  }
+
+}
+
+@media (max-width: 768px) {
+  [data-theme="dark"] .theme-action-btn {
+    background: #334155;
+    color: #e2e8f0;
+  }
+}
