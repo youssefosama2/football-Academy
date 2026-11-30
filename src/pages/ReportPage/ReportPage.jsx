@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import "./ReportPage.css";
 import { ReportProvider, useReport } from "../../Context/ReportContext";
 import PlayerInfoCard from "../../components/PlayerReport/PlayerInfoCard/PlayerInfoCard";
@@ -22,6 +22,9 @@ function ReportContent() {
   const { ref: performanceRef, inView: performanceInView } = useInView({ triggerOnce: true, threshold: 0.1 });
   const { ref: evolutionRef, inView: evolutionInView } = useInView({ triggerOnce: true, threshold: 0.1 });
   const { ref: compareRef, inView: compareInView } = useInView({ triggerOnce: true, threshold: 0.1 });
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
   if (loading) {
     return (
       <div style={{ height: "100vh", display: "flex", justifyContent: "center", alignItems: "center" }}>
