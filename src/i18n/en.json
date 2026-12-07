@@ -508,22 +508,568 @@
      "noEvaluations": "No evaluations available",
      "tipLabel": "Tip: ",
      "tip": "Keep training consistently to improve weaknesses and enhance the player's overall performance."
+    },
+    "upcomingSchedule": {
+      "eyebrow": "Player Activities",
+      "title": "Upcoming Schedule",
+      "description": "Keep track of the player's upcoming training sessions and matches.",
+      "activitiesCount": "Events",
+      "training": "Training",
+      "match": "Match",
+      "cancelled": "Cancelled",
+      "unknownDate": "Unknown date",
+      "timeNotSpecified": "Time not specified",
+      "nextActivity": "Next Upcoming Activity",
+      "allActivities": "All Activities",
+      "activities": "Activities",
+      "emptyTitle": "No Upcoming Activities",
+      "emptyDescription": "There are currently no scheduled training sessions or matches for this player. New activities will appear here automatically.",
+      "footerNote": "Check this page regularly for new activities or updates to training sessions and matches."
     }
   },
   "report": {
-  "actions": {
-  "home": "Home",
-  "whatsapp": "WhatsApp",
-  "share": "Share",
-  "copyLink": "Copy Link",
-  "shareTitle": "Player Report",
-  "shareText": "View the player report",
-  "shareWhatsappTitle": "Player Report",
-  "linkCopied": "Link copied successfully",
-  "darkMode": "Dark Mode",
-  "lightMode": "Light Mode",
-  "switchToEnglish": "Switch to English",
-  "switchToArabic": "Switch to Arabic"
-  }
+    "actions": {
+    "home": "Home",
+    "whatsapp": "WhatsApp",
+    "share": "Share",
+    "copyLink": "Copy Link",
+    "shareTitle": "Player Report",
+    "shareText": "View the player report",
+    "shareWhatsappTitle": "Player Report",
+    "linkCopied": "Link copied successfully",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "switchToEnglish": "Switch to English",
+    "switchToArabic": "Switch to Arabic"
+    },
+    "page": {
+      "tabs": {
+        "label": "Player Report Sections",
+        "schedule": "Upcoming Schedule",
+        "report": "Player Report",
+        "nutrition": "Nutrition Guide"
+      }
+    }
+  },
+  "SmartNutritionGuide": {
+    "loading": "Preparing nutrition profile...",
+    "header": {
+      "title": "Sports Nutrition",
+      "description": "Practical guidance to help parents organize daily nutrition and support the player's sporting activities.",
+      "badge": "Educational Guide for Players"
+    },
+    "profile": {
+      "title": "Nutrition Profile",
+      "savedDescription": "Nutrition information is saved and can be reviewed or updated at any time.",
+      "emptyDescription": "Enter the basic information to help organize the player's nutrition habits.",
+      "complete": "Profile Complete",
+      "completion": "Profile Completion",
+      "edit": "Edit Nutrition Profile",
+      "setup": "Set Up Nutrition Profile"
+    },
+    "form": {
+      "title": "Nutrition Profile Information",
+      "description": "Enter information about activity, training, allergies, and dietary preferences.",
+      "close": "Close Form",
+      "notice": "This information is used for general educational guidance only. It is not used to diagnose health conditions or provide treatment plans.",
+      "activity": "Activity Outside the Academy",
+      "selectActivity": "Select Activity Level",
+      "levels": {
+        "low": "Low",
+        "medium": "Moderate",
+        "high": "High"
+      },
+      "days": "Training Days per Week",
+      "selectDays": "Select Number of Days",
+      "dayOption_one": "{{count}} day",
+      "dayOption_other": "{{count}} days",
+      "duration": "Duration of Each Training Session",
+      "selectDuration": "Select Training Duration",
+      "durations": {
+        "under_one_hour": "Less than one hour",
+        "one_to_one_half": "One to one and a half hours",
+        "over_one_half": "More than one and a half hours"
+      },
+      "allergyQuestion": "Does the player have any food allergies?",
+      "noAllergy": "No known allergies",
+      "hasAllergy": "Yes, has allergies",
+      "allergyDetails": "Food Allergy Details",
+      "allergyPlaceholder": "Enter the foods or ingredients that cause allergies...",
+      "disliked": "Foods the Player Dislikes",
+      "dislikedPlaceholder": "Example: Does not like fish or certain vegetables...",
+      "preferences": "Dietary Preferences",
+      "preferencesPlaceholder": "Enter any dietary preferences or usual food choices...",
+      "notes": "Additional Notes",
+      "notesPlaceholder": "Enter any additional information the parent would like to share...",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "save": "Save Nutrition Profile"
+    },
+    "saved": {
+      "badge": "Nutrition Profile Saved",
+      "title": "Saved Information Summary",
+      "edit": "Edit Information",
+      "delete": "Delete Profile",
+      "activity": "Activity Outside the Academy",
+      "days": "Training Days",
+      "daysValue_one": "{{count}} day per week",
+      "daysValue_other": "{{count}} days per week",
+      "duration": "Training Duration",
+      "allergy": "Food Allergies",
+      "hasAllergy": "Allergy Recorded",
+      "noAllergy": "No Recorded Allergies",
+      "allergyDetails": "Recorded Allergy Details",
+      "updated": "Last Updated"
+    },
+    "library": {
+      "title": "Sports Nutrition Guide",
+      "description": "Choose a topic and explore practical nutrition guidance.",
+      "count_one": "{{count}} topic",
+      "count_other": "{{count}} topics",
+      "open": "Section Open",
+      "explore": "Explore Guidance"
+    },
+    "sections": {
+      "pre-training": {
+        "title": "Before Training",
+        "description": "Nutritional preparation before physical activity."
+      },
+      "post-training": {
+        "title": "After Training",
+        "description": "Nutrition and recovery after physical effort."
+      },
+      "match-day": {
+        "title": "Match Day",
+        "description": "Nutritional preparation before and after a match."
+      },
+      "rest-days": {
+        "title": "Rest Days",
+        "description": "Balanced nutrition during recovery days."
+      },
+      "hydration": {
+        "title": "Hydration",
+        "description": "Hydration habits during physical activity."
+      },
+      "sleep": {
+        "title": "Sleep and Recovery",
+        "description": "Healthy sleep, rest, and recovery habits."
+      },
+      "healthy-meals": {
+        "title": "Healthy Meals",
+        "description": "A varied library of everyday meal ideas."
+      },
+      "nutrition-insights": {
+        "title": "Nutrition Insights",
+        "description": "A guidance summary based on the nutrition profile."
+      }
+    },
+    "content": {
+      "pre-training": {
+        "subtitle": "Choosing suitable food before training can help players start comfortably without feeling too full.",
+        "tip": "Suitable food choices differ from one player to another. It is best to rely on familiar foods that suit the player and do not cause discomfort.",
+        "cards": [
+          {
+            "icon": "⏰",
+            "title": "The Meal Before Training",
+            "text": "The main meal is preferably eaten around 3 hours before training. The suitable timing varies depending on meal size and the player. Avoid large meals immediately before activity."
+          },
+          {
+            "icon": "🍌",
+            "title": "If the Player Gets Hungry Before Training",
+            "text": "If training is approaching and the player needs a light snack, familiar and suitable options may include:",
+            "items": ["A banana or another suitable fruit.", "A cheese sandwich if suitable and there is no allergy.", "Toast or bread with a light filling.", "Yogurt if the player tolerates it."]
+          },
+          {
+            "icon": "💧",
+            "title": "Water Before Activity",
+            "text": "Drink water regularly throughout the day and prepare a water bottle before going to training. Do not wait until feeling very thirsty."
+          },
+          {
+            "icon": "⚠️",
+            "title": "Things to Avoid",
+            "items": ["Large, heavy meals immediately before training.", "Foods that upset the player's stomach.", "Trying new foods before an important match.", "Energy drinks and stimulants.", "Supplements without professional advice."]
+          }
+        ]
+      },
+      "post-training": {
+        "subtitle": "After training, the player's body needs varied food, water, and enough time to rest.",
+        "tip": "If severe or repeated fatigue, dizziness, or unusual symptoms occur after training, seek medical evaluation rather than relying only on dietary changes.",
+        "cards": [
+          {
+            "icon": "🍽️",
+            "title": "Post-Training Meal Ideas",
+            "text": "Special sports food is not necessary. A balanced home-cooked meal can be suitable, such as:",
+            "items": ["Rice, pasta, or potatoes.", "Chicken, meat, eggs, or another suitable protein source.", "Cooked vegetables or salad.", "A piece of fruit if desired."]
+          },
+          {
+            "icon": "⏰",
+            "title": "When Should the Meal Be Eaten?",
+            "text": "There is no need to eat a large meal immediately after training. If lunch or dinner is coming soon, eat normally. If the meal will be delayed, choose a suitable snack until then."
+          },
+          {
+            "icon": "💧",
+            "title": "Replacing Fluids",
+            "text": "Drink water after training, especially in hot weather or after heavy sweating. Water should also be available during training."
+          },
+          {
+            "icon": "🛌",
+            "title": "Rest Is Part of Recovery",
+            "text": "Food is important, but sleep, training organization, and rest are also essential for recovery."
+          }
+        ]
+      },
+      "match-day": {
+        "subtitle": "Match day requires organization and calm. It is best to rely on familiar foods.",
+        "tip": "Avoid trying a new food, drink, or supplement for the first time on match day. Choose familiar foods that suit the player.",
+        "cards": [
+          {
+            "icon": "🍞",
+            "title": "The Meal Before the Match",
+            "text": "Choose a balanced, familiar meal and allow enough time for digestion before playing. This could be bread with eggs or suitable cheese, or another meal the player is used to."
+          },
+          {
+            "icon": "🍌",
+            "title": "Snack Before Playing",
+            "text": "If the player feels hungry before the match, a light snack such as a banana or a small sandwich may be suitable instead of a large meal immediately before playing."
+          },
+          {
+            "icon": "💧",
+            "title": "Preparing Water",
+            "text": "Prepare a personal water bottle and drink during breaks. Hydration is especially important in hot weather or during prolonged physical effort."
+          },
+          {
+            "icon": "🍽️",
+            "title": "After the Match",
+            "text": "After the match, the player can have a balanced meal according to meal timing and appetite, such as rice or pasta with a protein source and vegetables."
+          }
+        ]
+      },
+      "rest-days": {
+        "subtitle": "Rest days are as important as training days. The body needs balanced nutrition even without training.",
+        "tip": "A rest day does not mean restricting food. It is an opportunity for the body to recover and get enough rest.",
+        "cards": [
+          {
+            "icon": "🥗",
+            "title": "Keep a Varied Diet",
+            "text": "Even on rest days, the player's body needs varied food to support growth and recovery. Do not deprive the player of food or reduce meals simply because there is no training."
+          },
+          {
+            "icon": "🍽️",
+            "title": "Organizing Meals",
+            "text": "Regular breakfast, lunch, and dinner times can help maintain a suitable daily routine while considering the player's appetite and needs."
+          },
+          {
+            "icon": "💧",
+            "title": "Water Every Day",
+            "text": "Drinking water is important even on rest days, especially in summer or when the player is active during the day."
+          },
+          {
+            "icon": "🌿",
+            "title": "Light Activity and Rest",
+            "text": "A rest day is an opportunity for enough sleep, light activities, and normal play without adding heavy training."
+          }
+        ]
+      },
+      "hydration": {
+        "subtitle": "Water is important before, during, and after training. It should be a daily habit, not just a sports habit.",
+        "tip": "If severe dizziness, fainting, or confusion occurs during training, stop the activity immediately and seek emergency medical assistance.",
+        "cards": [
+          {
+            "icon": "💧",
+            "title": "Before Training",
+            "text": "Drink water regularly throughout the day and prepare a water bottle before going to training."
+          },
+          {
+            "icon": "⚽",
+            "title": "During Training",
+            "text": "Make water available to the player and encourage drinking during breaks, especially during long training sessions."
+          },
+          {
+            "icon": "🌡️",
+            "title": "Training in Hot Weather",
+            "text": "Heat increases the importance of rest and hydration. Use breaks and shaded areas, and follow the coach's instructions when temperatures are high."
+          },
+          {
+            "icon": "🥤",
+            "title": "Choosing a Drink",
+            "text": "Water is the main choice for most children's and teenagers' training sessions. Energy drinks are not suitable for children and teenagers and are not needed to play football."
+          }
+        ]
+      },
+      "sleep": {
+        "subtitle": "Good sleep helps the player's body rest, recover, and prepare for a new day.",
+        "tip": "If persistent fatigue or recurring sleep problems occur, consult a doctor for evaluation.",
+        "cards": [
+          {
+            "icon": "🌙",
+            "title": "Regular Sleep Schedule",
+            "text": "Try to keep consistent sleep and wake times while considering school and training schedules. Repeated late nights can cause fatigue and poor concentration."
+          },
+          {
+            "icon": "📱",
+            "title": "Reducing Screen Time Before Bed",
+            "text": "Reduce mobile phone, gaming, and video use before bedtime. Prepare school and training needs early.",
+            "items": ["Reduce screen use before bedtime.", "Prepare the school or training bag.", "Provide a quiet and comfortable sleeping space.", "Avoid heavy meals immediately before bedtime."]
+          },
+          {
+            "icon": "⏳",
+            "title": "Recommended Sleep Duration",
+            "text": "Children aged 6–12 generally need 9–12 hours of sleep per day. Teenagers aged 13–18 generally need 8–10 hours."
+          },
+          {
+            "icon": "🛌",
+            "title": "Balancing Training and Rest",
+            "text": "Training is important, but there must be enough time for sleep, school, and rest. Do not add training sessions at the expense of sleep."
+          }
+        ]
+      },
+      "healthy-meals": {
+        "subtitle": "A varied library of home-cooked meal ideas to help parents choose suitable meals for the player.",
+        "cards": [],
+        "tip": "These meals are general ideas, not a personalized nutrition plan. Suitable choices depend on the player's preferences, food tolerance, and dietary restrictions."
+      },
+      "nutrition-insights": {
+        "subtitle": "A summary to help parents review the player's information and consider training and nutrition habits.",
+        "cards": [],
+        "tip": "This summary is for awareness and organizing daily habits. It is not a medical diagnosis or treatment nutrition plan."
+      }
+    },
+    "meals": {
+      "heading": "Healthy Meal Library",
+      "description": "Varied home-cooked meal ideas for different times of the day.",
+      "searchPlaceholder": "Search for a meal or ingredient...",
+      "searchLabel": "Search meals",
+      "clearSearch": "Clear search",
+      "count_one": "{{count}} meal",
+      "count_other": "{{count}} meals",
+      "categories": {
+        "all": "All Meals",
+        "breakfast": "Breakfast",
+        "lunch": "Lunch",
+        "dinner": "Dinner",
+        "snacks": "Snacks",
+        "pre-training": "Pre-Training",
+        "post-training": "Post-Training"
+      },
+      "ingredientsTitle": "Suggested Ingredients",
+      "emptyTitle": "No matching meals found",
+      "emptyDescription": "Try a different search term or choose another category.",
+      "showAll": "Show All Meals",
+      "disclaimer": "These meals are general ideas, not a personalized nutrition plan. Suitable choices depend on the player's preferences, food tolerance, and dietary restrictions.",
+      "timing": {
+        "breakfast": "Breakfast",
+        "breakfastSnack": "Breakfast or Snack",
+        "lunch": "Lunch",
+        "dinner": "Dinner",
+        "lightDinner": "Light Meal or Dinner",
+        "snack": "Snack",
+        "beforeTraining": "At a suitable time before training",
+        "beforeActivity": "Snack before activity",
+        "afterTraining": "After training"
+      },
+      "notes": {
+        "meal1": "A simple and varied choice to start the day.",
+        "meal2": "A familiar home-cooked meal with flexible ingredients.",
+        "meal3": "Suitable when preparation time is limited.",
+        "meal4": "Texture and ingredients can be adjusted to the player's preferences.",
+        "meal5": "Simple ingredients available in most homes.",
+        "meal6": "The sandwich can be prepared easily before school.",
+        "meal7": "Fruit can be added if desired.",
+        "meal8": "Can be served with fruit instead of high-sugar toppings.",
+        "meal9": "A balanced home-cooked meal. Vegetables can be varied.",
+        "meal10": "An easy option to prepare for the family.",
+        "meal11": "Choose only if fish is suitable and there is no fish allergy.",
+        "meal12": "Can be prepared in one oven tray to save time.",
+        "meal13": "It is best to vary protein sources throughout the week.",
+        "meal14": "A familiar Egyptian home-cooked meal.",
+        "meal15": "A vegetarian option that can be part of a varied diet.",
+        "meal16": "Can be served as part of a varied meal depending on the ingredients.",
+        "meal17": "Use only if fish is suitable and there is no fish allergy.",
+        "meal18": "A simple choice when meat or chicken is unavailable.",
+        "meal19": "An easy meal that can be prepared quickly.",
+        "meal20": "A familiar home-cooked choice.",
+        "meal21": "Potatoes can be served in different ways for variety.",
+        "meal22": "Leftover cooked chicken can be used safely if stored properly.",
+        "meal23": "A suitable choice for players who tolerate dairy products.",
+        "meal24": "A simple meal made with readily available ingredients.",
+        "meal25": "Fruit that is easy to carry and eat.",
+        "meal26": "Varying fruit choices helps provide more options.",
+        "meal27": "A practical choice when feeling hungry.",
+        "meal28": "Choose if dairy products are tolerated and there is no allergy.",
+        "meal29": "A simple and varied alternative to packaged snacks.",
+        "meal30": "Can be served as cubes or slices.",
+        "meal31": "Fruit can be added if desired.",
+        "meal32": "Store safely until it is ready to be eaten.",
+        "meal33": "Can be served as a light option depending on the player's appetite.",
+        "meal34": "Do not serve if there is a nut allergy. Consider choking risks for young children.",
+        "meal35": "A light and familiar choice if suitable for the player.",
+        "meal36": "Allow enough time for digestion.",
+        "meal37": "A simple choice when a light snack is needed.",
+        "meal38": "Choose if it suits the player's stomach and causes no discomfort.",
+        "meal39": "A suitable home-cooked meal as part of the usual diet.",
+        "meal40": "A practical choice if the main meal will be delayed.",
+        "meal41": "Can be eaten as a main meal at the usual meal time.",
+        "meal42": "A varied snack if the main meal is not due yet."
+      },
+      "ingredients": {
+        "boiledEggs": "Boiled eggs",
+        "baladiBread": "Baladi bread",
+        "cheese": "Suitable cheese",
+        "vegetables": "Vegetables",
+        "fava": "Fava beans",
+        "tahini": "Tahini, if desired",
+        "cucumber": "Cucumber",
+        "tomato": "Tomato",
+        "bread": "Bread",
+        "fruit": "A piece of fruit",
+        "oats": "Oats",
+        "milk": "Suitable milk",
+        "banana": "Banana",
+        "cinnamon": "Cinnamon, if desired",
+        "boiledPotatoes": "Boiled potatoes",
+        "eggs": "Eggs",
+        "cottageCheese": "Suitable cottage cheese",
+        "flourOats": "Flour or oats",
+        "rice": "Rice",
+        "chicken": "Thoroughly cooked chicken",
+        "cookedVegetables": "Cooked vegetables",
+        "salad": "Salad",
+        "pasta": "Pasta",
+        "mincedMeat": "Thoroughly cooked minced meat",
+        "tomatoSauce": "Tomato sauce",
+        "cookedFish": "Thoroughly cooked fish",
+        "potatoes": "Potatoes",
+        "kofta": "Thoroughly cooked kofta",
+        "molokhia": "Molokhia",
+        "lentils": "Cooked lentils",
+        "stuffedVegetables": "Homemade stuffed vegetables",
+        "protein": "A suitable protein source",
+        "tuna": "Tuna",
+        "lemon": "Lemon",
+        "cookedEggs": "Thoroughly cooked eggs",
+        "lettuce": "Lettuce or cucumber",
+        "yogurt": "Suitable yogurt",
+        "apple": "Apple",
+        "seasonalFruit": "Suitable seasonal fruit",
+        "cutFruit": "Cut fruit",
+        "boiledCorn": "Boiled corn",
+        "dates": "Dates",
+        "unsaltedNuts": "Suitable nuts",
+        "toast": "Toast",
+        "jam": "A suitable amount of jam"
+      },
+      "items": {
+        "1": { "title": "Boiled Eggs with Cheese and Vegetables" },
+        "2": { "title": "Fava Beans with Tahini and Vegetables" },
+        "3": { "title": "Cheese and Cucumber Sandwich" },
+        "4": { "title": "Oats with Milk and Banana" },
+        "5": { "title": "Boiled Potatoes and Eggs" },
+        "6": { "title": "Fava Bean and Vegetable Sandwich" },
+        "7": { "title": "Cottage Cheese with Bread" },
+        "8": { "title": "Homemade Banana Pancakes" },
+        "9": { "title": "Rice, Chicken, and Vegetables" },
+        "10": { "title": "Pasta with Minced Meat" },
+        "11": { "title": "Fish, Rice, and Salad" },
+        "12": { "title": "Oven-Baked Chicken and Potatoes" },
+        "13": { "title": "Kofta, Rice, and Vegetables" },
+        "14": { "title": "Molokhia, Rice, and Chicken" },
+        "15": { "title": "Lentils, Rice, and Salad" },
+        "16": { "title": "Stuffed Vegetables and Vegetables" },
+        "17": { "title": "Tuna Pasta" },
+        "18": { "title": "Rice, Vegetables, and Eggs" },
+        "19": { "title": "Egg and Vegetable Sandwich" },
+        "20": { "title": "Fava Beans, Bread, and Salad" },
+        "21": { "title": "Potatoes, Cheese, and Vegetables" },
+        "22": { "title": "Homemade Chicken Sandwich" },
+        "23": { "title": "Yogurt, Fruit, and Oats" },
+        "24": { "title": "Cheese, Bread, and Vegetables" },
+        "25": { "title": "Banana" },
+        "26": { "title": "Apple or Seasonal Fruit" },
+        "27": { "title": "Small Cheese Sandwich" },
+        "28": { "title": "Yogurt and Fruit" },
+        "29": { "title": "Boiled Corn" },
+        "30": { "title": "Boiled Potatoes" },
+        "31": { "title": "Oats with Milk" },
+        "32": { "title": "Small Egg Sandwich" },
+        "33": { "title": "Dates and Fruit" },
+        "34": { "title": "Unsalted Nuts" },
+        "35": { "title": "Banana Before Training" },
+        "36": { "title": "Small Cheese Sandwich" },
+        "37": { "title": "Toast with Jam" },
+        "38": { "title": "Yogurt and Fruit" },
+        "39": { "title": "Rice, Chicken, and Vegetables" },
+        "40": { "title": "Egg and Vegetable Sandwich" },
+        "41": { "title": "Pasta with Minced Meat" },
+        "42": { "title": "Yogurt, Banana, and Oats" }
+      }
+    },
+    "insights": {
+      "heading": "Nutrition Profile Summary",
+      "start": {
+        "title": "Set Up the Nutrition Profile",
+        "text": "Complete the basic information to display a summary related to the player's activity and training."
+      },
+      "activity": {
+        "title": "Daily Activity",
+        "low": "Activity level outside the academy: Low. Suitable daily movement for the player's age can be encouraged alongside training.",
+        "medium": "Activity level outside the academy: Moderate. Maintain a suitable balance between training, daily activity, and rest.",
+        "high": "Activity level outside the academy: High. Consider other daily activities when organizing training and rest."
+      },
+      "days": {
+        "title": "Training Days",
+        "high": "The player trains {{days}} days per week. With frequent weekly training, it is important to organize meals and sleep and allow enough time for rest.",
+        "medium": "The player trains {{days}} days per week. Maintain regular meals and hydration on both training and rest days.",
+        "low": "The player trains {{days}} days per week. Training days can help build a regular routine for food, sleep, and activity."
+      },
+      "duration": {
+        "title": "Training Duration",
+        "under_one_hour": "Training lasts less than one hour. Maintain hydration and balanced meals, even during shorter sessions.",
+        "one_to_one_half": "Training lasts one to one and a half hours. Prepare water before training and pay attention to regular meals before and after activity.",
+        "over_one_half": "Training lasts more than one and a half hours. Longer sessions make water availability, breaks, and weather conditions especially important."
+      },
+      "allergy": {
+        "title": "Food Allergies",
+        "yes": "The following allergy has been recorded: {{details}}. Check ingredients and food labels and consider possible cross-contamination before serving food.",
+        "no": "No food allergies are recorded in the profile. Update the information if a new allergy develops."
+      },
+      "disliked": {
+        "title": "Disliked Foods",
+        "text": "Recorded foods: {{foods}}. These preferences can be considered when choosing meals while maintaining dietary variety."
+      },
+      "preferences": {
+        "title": "Dietary Preferences"
+      },
+      "notes": {
+        "title": "Additional Notes"
+      }
+    },
+    "allergyWarning": {
+      "title": "Warning: A Food Allergy Is Recorded",
+      "description": "Meal examples are not automatically safe. Check ingredients and food labels, consider possible cross-contamination, and consult a specialist when needed."
+    },
+    "disclaimer": {
+      "title": "Important Disclaimer",
+      "text": "Nutrition information is stored locally on this device and browser only and may be lost if browser data is cleared. Do not enter information you do not wish to store on this device. This educational guidance is not a medical diagnosis or treatment and does not replace consultation with a qualified sports nutrition specialist for children and teenagers. The content should be reviewed by a qualified professional before official adoption."
+    },
+    "common": {
+      "unspecified": "Not specified",
+      "unavailable": "Unavailable",
+      "close": "Close",
+      "importantTip": "Important Tip"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this player's nutrition profile? The information will be deleted only from this device and browser."
+    },
+    "errors": {
+      "read": "Unable to read the saved nutrition profile.",
+      "player": "Unable to identify the player. Please refresh the page.",
+      "activity": "Please select an activity level.",
+      "days": "Please select a valid number of training days from 1 to 7.",
+      "duration": "Please select the training duration.",
+      "allergyDetails": "Please enter the food allergy details.",
+      "allergyStatus": "Please specify the food allergy status.",
+      "save": "Unable to save the information on this device. Make sure there is enough browser storage space.",
+      "delete": "Unable to delete the nutrition profile. Please try again."
+    }
   }
 }

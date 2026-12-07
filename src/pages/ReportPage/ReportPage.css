@@ -270,3 +270,335 @@ td{
   }
 
 }
+/* Parent Tabs */
+
+.parent-tabs-wrapper {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px 12px 0 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.parent-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  border-bottom: none;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.parent-tabs .nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 22px;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.parent-tabs .nav-link:hover {
+  color: #23395b;
+  background: #f8fafc;
+}
+
+.parent-tabs .nav-link.active {
+  color: #23395b;
+  background: transparent;
+  border-bottom-color: #23395b;
+}
+
+.parent-tab-icon {
+  font-size: 18px;
+}
+
+.parent-tab-content {
+  min-height: 300px;
+}
+
+.parent-placeholder {
+  min-height: 350px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.parent-placeholder-icon {
+  font-size: 48px;
+  margin-bottom: 18px;
+}
+
+.parent-placeholder h4 {
+  color: #23395b;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.parent-placeholder p {
+  max-width: 500px;
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+  .parent-tabs {
+    gap: 0;
+  }
+
+  .parent-tabs .nav-link {
+    flex: 1;
+    padding: 13px 10px;
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .parent-tab-icon {
+    font-size: 16px;
+  }
+}
+/* =========================================
+   REPORT PAGE TABS
+========================================= */
+
+.report-page .parent-tabs-wrapper {
+  width: 100%;
+  margin: 24px 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.report-page .parent-tabs {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+
+  width: 100%;
+  padding: 6px;
+
+  background: #f1f4f8;
+  border: 1px solid #e4e9f0;
+  border-radius: 14px;
+
+  overflow: hidden;
+}
+
+/* إزالة تنسيقات Bootstrap */
+
+.report-page .parent-tabs.nav-tabs {
+  border: 1px solid #e4e9f0 !important;
+  border-bottom: 1px solid #e4e9f0 !important;
+}
+
+.report-page .parent-tabs .nav-link {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin: 0 !important;
+  padding: 13px 16px;
+
+  border: 1px solid transparent !important;
+  border-radius: 10px !important;
+
+  background: transparent !important;
+  color: #64748b !important;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Icon */
+
+.report-page .parent-tab-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+
+  border-radius: 8px;
+  background: rgba(35, 57, 91, 0.07);
+
+  font-size: 16px;
+}
+
+/* Hover */
+
+.report-page .parent-tabs .nav-link:not(.active):hover {
+  background: rgba(35, 57, 91, 0.06) !important;
+  color: #23395b !important;
+}
+
+/* Active */
+
+.report-page .parent-tabs .nav-link.active,
+.report-page .parent-tabs .nav-link.active:hover {
+  background: #23395b !important;
+  color: #ffffff !important;
+
+  border: 1px solid #23395b !important;
+  border-radius: 10px !important;
+
+  box-shadow: 0 2px 8px rgba(35, 57, 91, 0.15);
+}
+
+.report-page .parent-tabs .nav-link.active .parent-tab-icon {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* إزالة أي خطوط أو ظلال Bootstrap */
+
+.report-page .parent-tabs .nav-link::before,
+.report-page .parent-tabs .nav-link::after {
+  display: none !important;
+  content: none !important;
+}
+
+.report-page .parent-tabs .nav-link:focus {
+  box-shadow: none;
+}
+
+.report-page .parent-tabs .nav-link:focus-visible {
+  outline: 2px solid #6f91c4;
+  outline-offset: -2px;
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+[data-theme="dark"] .report-page .parent-tabs-wrapper {
+  background: transparent !important;
+}
+
+[data-theme="dark"] .report-page .parent-tabs,
+[data-theme="dark"] .report-page .parent-tabs.nav-tabs {
+  background: #202f43 !important;
+  border: 1px solid #334155 !important;
+  border-bottom: 1px solid #334155 !important;
+}
+
+[data-theme="dark"] .report-page .parent-tabs .nav-link {
+  background: transparent !important;
+  color: #a6b4c7 !important;
+  border: 1px solid transparent !important;
+}
+
+[data-theme="dark"] .report-page .parent-tabs .nav-link:not(.active):hover {
+  background: rgba(155, 184, 227, 0.08) !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .report-page .parent-tabs .nav-link.active,
+[data-theme="dark"] .report-page .parent-tabs .nav-link.active:hover {
+  background: #36577f !important;
+  color: #172940 !important;
+  border: 1px solid #36577f !important;
+  box-shadow: none;
+}
+
+[data-theme="dark"] .report-page .parent-tabs .nav-link.active .parent-tab-icon {
+  background: rgba(23, 41, 64, 0.12);
+}
+
+[data-theme="dark"] .report-page .parent-tab-icon {
+  background: rgba(155, 184, 227, 0.1);
+}
+
+/* =========================================
+   TAB CONTENT
+========================================= */
+
+.report-page .parent-tab-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.report-page .parent-tab-content > section {
+  width: 100%;
+  animation: reportTabEnter 0.25s ease;
+}
+
+@keyframes reportTabEnter {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .report-page .parent-tabs-wrapper {
+    margin: 18px 0;
+  }
+
+  .report-page .parent-tabs {
+    gap: 4px;
+    padding: 5px;
+  }
+
+  .report-page .parent-tabs .nav-link {
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 3px;
+    font-size: 12px;
+  }
+
+  .report-page .parent-tab-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 400px) {
+  .report-page .parent-tabs .nav-link {
+    font-size: 10px;
+    padding: 9px 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .report-page .parent-tabs .nav-link {
+    transition: none;
+  }
+
+  .report-page .parent-tab-content > section {
+    animation: none;
+  }
+}

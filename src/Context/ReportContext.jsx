@@ -27,6 +27,7 @@ export const ReportProvider = ({
   const [allEvaluations, setAllEvaluations] = useState([]);
   const [academyStats, setAcademyStats] = useState(null);
   const [playerSubscription, setPlayerSubscription] = useState(null);
+  const [upcomingActivities, setUpcomingActivities] = useState([]);
   const [loading, setLoading] = useState(true);
 
   const loadReportData = useCallback(async () => {
@@ -37,6 +38,7 @@ export const ReportProvider = ({
       setAllEvaluations([]);
       setAcademyStats(null);
       setPlayerSubscription(null);
+      setUpcomingActivities([]);
       setLoading(false);
       return;
     }
@@ -50,6 +52,7 @@ export const ReportProvider = ({
       setAllEvaluations([]);
       setAcademyStats(null);
       setPlayerSubscription(null);
+      setUpcomingActivities([]);
 
       let reportData = null;
 
@@ -85,14 +88,19 @@ export const ReportProvider = ({
         setAllEvaluations([]);
         setAcademyStats(null);
         setPlayerSubscription(null);
+        setUpcomingActivities([]);
         return;
       }
 
       const player = reportData.player;
 
       // قراءة ملخص الاشتراك من نفس RPC الخاص بالتقرير العام
-      // لا يوجد استعلام منفصل على جدول subscriptions
       const subscriptionSummary = reportData.subscription ?? null;
+
+      // قراءة المواعيد القادمة من نفس RPC
+      const activities = Array.isArray(reportData.upcomingActivities)
+        ? reportData.upcomingActivities
+        : [];
 
       // تجهيز التقييمات
       const playerEvaluations = Array.isArray(reportData.evaluations)
@@ -104,6 +112,7 @@ export const ReportProvider = ({
       setAllEvaluations(playerEvaluations);
       setAcademyStats(reportData.academyStats || null);
       setPlayerSubscription(subscriptionSummary);
+      setUpcomingActivities(activities);
 
       // اختيار التقييم الحالي
       if (playerEvaluations.length > 0) {
@@ -126,6 +135,7 @@ export const ReportProvider = ({
       setAllEvaluations([]);
       setAcademyStats(null);
       setPlayerSubscription(null);
+      setUpcomingActivities([]);
     } finally {
       setLoading(false);
     }
@@ -143,6 +153,7 @@ export const ReportProvider = ({
         allEvaluations,
         academyStats,
         playerSubscription,
+        upcomingActivities,
         loading,
       }}
     >
